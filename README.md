@@ -1,46 +1,23 @@
-## tappo180gg
+<div align="center">
 
-I'm a 14 year old developer from Italy and I'm trying to become a full stack developer!
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Tappo_Sys"></picture>
 
-## About me:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="38.610%" alt=""></picture><a href="https://www.tappodev.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="22.778%" alt="language"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="38.610%" alt=""></picture>
 
-```javascript
-const developer = {
-  name: "Giuseppe",
-  location: "Italy",
-  role: "A little developer :D",
-  focus: "Web Development",
-};
-```
-## 🧠 Tech Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-### 🎨 Frontend
-**Core**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)<br>
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)<br>
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-**Framework & UI**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)<br> (I'm learning this!)
+<a href="https://github.com/tappo180gg/AFK-Desktop-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-afk-desktop-cli-dark.svg"><img src="assets/project-afk-desktop-cli-light.svg" width="49%" alt="AFK-Desktop-CLI"></picture></a>&nbsp;<a href="https://github.com/tappo180gg/tappodev-blog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tappodev-blog-dark.svg"><img src="assets/project-tappodev-blog-light.svg" width="49%" alt="tappodev-blog"></picture></a>
 
-### ⚙️ Backend
-**Runtime & Framework**  
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)<br> (I'm learning this, but I'm at an intermediate level!)
+<a href="https://github.com/tappo180gg/rock_that_body-song-in-python-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rock-that-body-song-in-python-dark.svg"><img src="assets/project-rock-that-body-song-in-python-light.svg" width="49%" alt="rock_that_body-song-in-python-"></picture></a>&nbsp;<a href="https://github.com/tappo180gg/tappo180gg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tappo180gg-dark.svg"><img src="assets/project-tappo180gg-light.svg" width="49%" alt="tappo180gg"></picture></a>
 
-### 🗄️ Database & ORM / ODM
-**Relational Databases**  
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)<br> (I'm learning this!)
-### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)<br>
-![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=flat-square&logo=gnu-bash&logoColor=white)<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-### 🛠️ DevOps & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)<br>
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)<br>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<a href="https://example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/tappo180gg?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-## Contact me!
-- **Email**: contact.tappo@gmail.com
-- **website**: [tappodev.com](https://tappodev.com/index.html) (italian website for now)
- [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Y1B322EL7Z)
+<a href="https://metawka.github.io/expressive-profile/?from=tappo180gg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>
