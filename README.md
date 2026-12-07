@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/tappo180gg/AFK-Desktop-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-afk-desktop-cli-dark.svg"><img src="assets/project-afk-desktop-cli-light.svg" width="49%" alt="AFK-Desktop-CLI"></picture></a>&nbsp;<a href="https://github.com/tappo180gg/tappodev-blog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tappodev-blog-dark.svg"><img src="assets/project-tappodev-blog-light.svg" width="49%" alt="tappodev-blog"></picture></a>
-
-<a href="https://github.com/tappo180gg/rock_that_body-song-in-python-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rock-that-body-song-in-python-dark.svg"><img src="assets/project-rock-that-body-song-in-python-light.svg" width="49%" alt="rock_that_body-song-in-python-"></picture></a>&nbsp;<a href="https://github.com/tappo180gg/tappo180gg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tappo180gg-dark.svg"><img src="assets/project-tappo180gg-light.svg" width="49%" alt="tappo180gg"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
