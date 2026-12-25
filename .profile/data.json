@@ -1,5 +1,5 @@
 {
- "key": "a305faea",
+ "key": "bfc6cab",
  "stars": 3,
  "contributions": 63,
  "repos": 4,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
