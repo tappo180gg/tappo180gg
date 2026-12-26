@@ -1,5 +1,5 @@
 {
- "key": "bfc6cab",
+ "key": "74f2de6c",
  "stars": 3,
  "contributions": 63,
  "repos": 4,
@@ -114,9 +114,13 @@
    {
     "c": 0,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
